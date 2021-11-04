@@ -1,3 +1,3 @@
 Welcome to the Opaal wiki!
 
-[Hardware list]
+[Hardware list|hardware-list]
