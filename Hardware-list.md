@@ -4,6 +4,8 @@
 * RTC DS3231 I2C (1)
 * OLED SSD1306 0,96 I2C (1)
 * Driver P4115adj LED 200mA - 700mA PWM/Lin ADj (8)
+* IRL540N
+* 10 kΩ resistor
 # LED light
 * Power LED EPISTAR 1W White Full Spectrum 45Mil + PCB (10)
 * Power LED EPISTAR 1W Royal Blue 45 mil  + PCB (3)
