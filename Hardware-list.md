@@ -1,6 +1,6 @@
 # Electronic components
-* NANO V3 - 16MHz USB - ATmega328P + CH340
-* DC-DC Step-Down Converter - Mini 360 - 1,8A 1-17V
+* NANO V3 - 16MHz USB - ATmega328P + CH340 (1)
+* DC-DC Step-Down Converter - Mini 360 - 1,8A 1-17V (1)
 * RTC DS3231 I2C (1)
 * OLED SSD1306 0,96 I2C (1)
 * Driver P4115adj LED 200mA - 700mA PWM/Lin ADj (8)
@@ -12,7 +12,7 @@
 * Power LED EPISTAR 1W YELLOW 45Mil + PCB (2)
 * Collimator Power Led MINI 60 stopni (20)
 # Lamp case
-* Lamp legs wide 160mm
+* Lamp legs set wide 160mm
 * Dibond (2 x 100 x 142 mm) - wide 16cm
 * plexiglass transparent 2x100x142mm
 * Alu profile wide 16cm
