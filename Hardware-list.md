@@ -11,7 +11,7 @@
 * Power LED EPISTAR 1W White Full Spectrum 45Mil + PCB (10)
 * Power LED EPISTAR 1W Royal Blue 45 mil  + PCB (3)
 * Power LED EPISTAR 1W Deep Red 45Mil + PCB (3)
-* Dioda Power LED ZIELONA 1W GREEN 45mil + PCB (2)
+* Power LED EPISTAR 1W Green 45Mil + PCB (2)
 * Power LED EPISTAR 1W YELLOW 45Mil + PCB (2)
 * Collimator Power Led MINI 60 stopni (20)
 # Lamp case
