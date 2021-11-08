@@ -1,1 +1,1 @@
-x
+![Wiring diagram](http://opaal.raon.pl/opaal_prototype_01.jpg)
