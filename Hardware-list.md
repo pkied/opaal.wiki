@@ -13,7 +13,7 @@
 * Power LED EPISTAR 1W Deep Red 45Mil + PCB (3)
 * Power LED EPISTAR 1W Green 45Mil + PCB (2)
 * Power LED EPISTAR 1W YELLOW 45Mil + PCB (2)
-* Collimator Power Led MINI 60 stopni (20)
+* Collimator Power Led MINI 60 (20)
 # Lamp case
 * Lamp legs set wide 160mm
 * Dibond (2 x 100 x 142 mm) - wide 16cm
