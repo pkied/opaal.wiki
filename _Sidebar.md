@@ -1,1 +1,1 @@
-Hi! Find me and get help on Polish facebook group [Oświetlenie Power LED Aquarium](https://www.facebook.com/groups/779087948877918)
+Hi! Find [me](https://github.com/pkied) and get help on Polish facebook group [Oświetlenie Power LED Aquarium](https://www.facebook.com/groups/779087948877918)
