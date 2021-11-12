@@ -12,3 +12,21 @@
 
 ## Czas rozpoczęcia cyklu dziennego (minuta)
 ![Czas rozpoczęcia cyklu dziennego (minuta)](http://opaal.raon.pl/md05.jpg)
+
+## uz
+![uz](http://opaal.raon.pl/md06.jpg)
+
+## uz
+![uz](http://opaal.raon.pl/md07.jpg)
+
+## uz
+![uz](http://opaal.raon.pl/md08.jpg)
+
+## uz
+![uz](http://opaal.raon.pl/md09.jpg)
+
+## uz
+![uz](http://opaal.raon.pl/md10.jpg)
+
+## uz
+![uz](http://opaal.raon.pl/md11.jpg)
