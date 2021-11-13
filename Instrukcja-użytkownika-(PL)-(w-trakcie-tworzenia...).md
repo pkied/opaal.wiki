@@ -4,7 +4,8 @@ Lampa służy do oświetlania roślinnego akwarium słodkowodnego. Światło lam
 # Obudowa
 Aluminiowa obudowa umożliwia odprowadzanie ciepła. Dodatkowe wentylatory chłodzą obudowę. Wentylatory włączają się automatycznie. Na obudowie umieszczony jest ekran OLED, który służy do wyświetlania bieżącego stanu lampy oraz jej konfiguracji.
 ![Lamp top](http://opaal.raon.pl/opaal_top.jpg)
-Nóżki lampy umieszczone są z obu stron obudowy. Na jednej z nóżek znajdują się porty i przyciski sterujące.
+
+Nóżki lampy umieszczone są z obu stron obudowy. Na jednej z nóżek znajdują się gniazda oraz przyciski sterujące.
 ![Lamp side](http://opaal.raon.pl/opaal_side.jpg)
 
 ![Lamp ports and buttons](http://opaal.raon.pl/opaal_ports.jpg)
