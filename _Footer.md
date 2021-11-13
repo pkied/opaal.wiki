@@ -1,1 +1,0 @@
-![bottom](http://opaal.raon.pl/opaal_bottom.jpg)
