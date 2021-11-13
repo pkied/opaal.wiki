@@ -1,5 +1,12 @@
+#Informacje ogólne
+Lampa służy do oświetlania roślinnego akwarium słodkowodnego. Światło lampy jest odpowiednie dla uprawy roślin akwariowych oraz dobrze odwzorowuje kolory ryb. Lampa bez zewnętrznego sterownika, symuluje cykl oświetlenia słonecznego w ciągu doby: świt, dzień, zmierzch, księżyc i noc. Konfiguracja lampy odbywa się przy użyciu przycisków i ekranu oled, które zostały umieszczone na obudowie.
 
-## Obudowa
+# Obudowa
+Aluminiowa obudowa umożliwia odprowadzanie ciepła. Dodatkowe wentylatory chłodzą obudowę. Wentylatory włączają się automatycznie. Na obudowie umieszczony jest ekran OLED, który służy do wyświetlania bieżącego stanu lampy oraz jej konfiguracji.
+
+![Bieżący czas (minuta)](http://opaal.raon.pl/opaal_top.jpg)
+
+
 ![Bieżący czas (minuta)](http://opaal.raon.pl/opaal_top.jpg)
 ![Bieżący czas (minuta)](http://opaal.raon.pl/opaal_side.jpg)
 ![Bieżący czas (minuta)](http://opaal.raon.pl/opaal_ports.jpg)
