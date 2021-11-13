@@ -119,19 +119,19 @@ Możesz dostosować barwę światła dla poszczególnych pór dnia: noc (night),
 
 ***
 
-30. static const float c_lampColorProfiles[COLI_COUNT][CHI_COUNT] = { //w,r,g,b,y
+`30. static const float c_lampColorProfiles[COLI_COUNT][CHI_COUNT] = { //w,r,g,b,y`
 
-31.    {0.0, 0.0, 0.0, 0.0, 0.0},    //NIGHT
+`31.    {0.0, 0.0, 0.0, 0.0, 0.0},    //NIGHT`
 
-32.    {0.1, 0.1, 0.06, 0.03, 0.4},  //SUNRISE
+`32.    {0.1, 0.1, 0.06, 0.03, 0.4},  //SUNRISE`
 
-33.    {1.0, 1.0, 0.6, 0.3, 0.0},    //SUNTOP
+`33.    {1.0, 1.0, 0.6, 0.3, 0.0},    //SUNTOP`
 
-34.    {0.1, 0.1, 0.06, 0.03, 0.4},  //SUNSET
+`34.    {0.1, 0.1, 0.06, 0.03, 0.4},  //SUNSET`
 
-35.    {0.01, 0.0, 0.0, 0.0, 0.0}    //MOON
+`35.    {0.01, 0.0, 0.0, 0.0, 0.0}    //MOON`
 
-36. };
+`36. };`
 
 ***
 
