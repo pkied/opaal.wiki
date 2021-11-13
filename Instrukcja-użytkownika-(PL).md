@@ -17,7 +17,7 @@ Od lewej widoczne:
 ![Lamp ports and buttons](http://opaal.raon.pl/opaal_ports.jpg)
 
 # Ekran
-Ekran podzielony jest na 2 części: pasek stanu na górze, oraz obszar roboczy  poniżej. Zaraz po włączeniu zasilania widoczny jest zarówno pasek stanu jak i obszar roboczy, na którym wyświetlana jest bieżący czas (godzina i minuta).
+Ekran podzielony jest na 2 części: pasek stanu na górze, oraz obszar roboczy  poniżej. Zaraz po włączeniu zasilania widoczny jest zarówno pasek stanu jak i obszar roboczy, na którym wyświetlany jest bieżący czas (godzina i minuta).
 
 ![OLED clock](http://opaal.raon.pl/md01.jpg)
 
