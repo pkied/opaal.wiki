@@ -11,7 +11,7 @@ Nóżki lampy umieszczone są z obu stron obudowy. Na jednej z nóżek znajdują
 Od lewej widoczne:
 * gniazdo USB 2.0 połączone bezpośrednio z Arduino (umożliwia bezpośrednie programowanie lampy);
 * przycisk wyboru trybu konfiguracji (_ang. mode_), dalej oznaczony jako **MODE**;
-* przycisk wyboru wartości (_ang. select), dalej oznaczony jako **SELECT**;
+* przycisk wyboru wartości (_ang. select_), dalej oznaczony jako **SELECT**;
 * gniazdo DC 9V.
 
 ![Lamp ports and buttons](http://opaal.raon.pl/opaal_ports.jpg)
