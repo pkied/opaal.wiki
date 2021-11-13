@@ -1,3 +1,5 @@
+![Prototype](http://opaal.raon.pl/opaal_topside.jpg)
+![Prototype](http://opaal.raon.pl/opaal_light.jpg)
 ![Prototype](http://opaal.raon.pl/opaal_prototype_05.jpg)
 ![Prototype](http://opaal.raon.pl/opaal_prototype_04.jpg)
 ![Prototype bottom](http://opaal.raon.pl/opaal_prototype_01.jpg)
