@@ -30,7 +30,11 @@ Na pasku stanu wyświetlane są bieżące informacje o stanie oświetlenia (od l
 Ekran zostanie automatyczne wyłączony po upływie 1 minuty (tryb uśpienia). Aby włączyć ekran, wybierz **MODE**.
 
 # Symulacja oświetlenia w cyklu pór dnia
-Lampa symuluje pory dnia: wschód słońca, dzień, zachód, oraz nocy: światło księżycowe i noc. Wschód oraz zachód słońca trwają pół godziny. Jeśli ustawisz rozpoczęcie cyklu dziennego na godzinę 10:00 i czas trwania dnia na 10 godzin (patrz niżej), to wschód słońca nastąpi o 10:00, następnie od 10:30 do 19:30, symulowane będzie pełne światło słoneczne. O 19:30 nastąpi zachód słońca. O godzinie 20:00 włączone zostanie oświetlenie księżycowe, którego czas trwania ustawisz podczas konfiguracji. Po tym czasie nastąpi noc, czyli całkowite wyłączenie oświetlenia.
+Lampa symuluje pory dnia: wschód słońca, dzień, zachód, oraz nocy: światło księżycowe i noc. Wschód oraz zachód słońca trwają pół godziny.
+
+Jeśli ustawisz rozpoczęcie cyklu dziennego na godzinę 10:00 i czas trwania dnia na 10 godzin (patrz niżej), to wschód słońca nastąpi o 10:00, następnie od 10:30 do 19:30, symulowane będzie pełne światło słoneczne. O 19:30 nastąpi zachód słońca. O godzinie 20:00 włączone zostanie oświetlenie księżycowe, którego czas trwania ustawisz podczas konfiguracji. Po tym czasie nastąpi noc, czyli całkowite wyłączenie oświetlenia.
+
+Przejście z jednej pory w drugą następuje płynnie w czasie ustawionym podczas konfiguracji.
 
 # Konfiguracja lampy
 Konfiguracja odbywa się poprzez zmianę trybu konfiguracji przyciskiem **MODE** oraz wybór odpowiedniej wartości przyciskiem **SELECT**. Na ekranie będziesz widział właściwość, którą konfigurujesz oraz wybraną wartość. Za każdym razem, gdy wciśniesz **MODE**, na ekranie zostanie wyświetlona kolejna właściwość konfiguracji oraz jej aktualna wartość
