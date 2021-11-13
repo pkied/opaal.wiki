@@ -1,3 +1,9 @@
+
+## Obudowa
+![Bieżący czas (minuta)](http://opaal.raon.pl/opaal_top.jpg)
+![Bieżący czas (minuta)](http://opaal.raon.pl/opaal_side.jpg)
+![Bieżący czas (minuta)](http://opaal.raon.pl/opaal_ports.jpg)
+
 ## Zegarek
 ![Zegarek](http://opaal.raon.pl/md01.jpg)
 
