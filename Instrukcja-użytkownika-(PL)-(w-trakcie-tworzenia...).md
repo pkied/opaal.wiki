@@ -83,3 +83,35 @@ w tym trybie zapiszesz ustawienia, łącznie z bieżącym czasem. Jeśli tego ni
 ![Save settings](http://opaal.raon.pl/md11.jpg)
 
 Aby wykonać zapis ustawień, wciśnij **SELECT**. Na ekranie roboczym zobaczysz zmianę NO na YES, po czym ekran zgaśnie przejdzie w tryb uśpienia.
+
+# Dostosowanie oprogramowania kontrolera
+Pobrane [oprogramowanie](https://github.com/pkied/opaal) możesz dostosować do zbudowanej przez siebie lampy.
+
+## Pin sterowania i temperatura aktywnego chłodzenia
+W zależności od potrzeb i połączenia kontrolera, możesz zmienić pin sterujący oraz temperaturę włączenia i wyłączenia wentylatorów. Odpowiada za to linia w pliku **opaal.ino**:
+`15. fan.begin(37, 34, 11);`
+Argumenty:
+1. Temperatura włączenia
+2. Temperatura wyłączenia
+3. numer pinu kontrolera (musi być to pin PWM).
+
+## Piny kontroli kanałów barw (driverów)
+Każdy kolor LED powinien posiadać niezależne sterowanie. W zależności od pinów, do których zostały podpięte drivery, możesz wskazać te piny dla kolejnych kanałów barw. W tym przypadku będą to: biały (w), czerwony (r), zielony (g), niebieski (b) oraz żółty (y). Odpowiadają za to linie w pliku **opaal_lamp.h**:
+
+`26. static const byte c_lampChannelPins[CHI_COUNT] = { //w,r,g,b,y`
+`27.     3, 10, 6, 9, 5`
+`28. };`
+
+## Barwa światła (moc kanałów) dla pór dnia
+Możesz dostosować barwę światła dla poszczególnych pór dnia: noc (night), świt (sunrise), dzień (suntop), wieczór (sunset), światło księżyca (moon). Kolejne wartości w danym wierszu odpowiadają kolejnym kolorom: biały (w), czerwony (r), zielony (g), niebieski (b) oraz żółty (y). Wartość mocy danego kanału określa liczba rzeczywista z zakresu od 0.0 do 1.0. 0.0 oznacza całkowite wyłączenie danego kanału, natomiast 1.0 - maksymalną moc. Pamiętaj, że ostateczna moc światła zostanie dodatkowo ograniczona poprzez ustawienie globalnej mocy oświetlenia. Za ustawienie mocy dla poszczególnych pór dnia odpowiadają linie kodu w pliku **opaal_lamp.h**:
+
+30. static const float c_lampColorProfiles[COLI_COUNT][CHI_COUNT] = { //w,r,g,b,y
+31.    {0.0, 0.0, 0.0, 0.0, 0.0},    //NIGHT
+32.    {0.1, 0.1, 0.06, 0.03, 0.4},  //SUNRISE
+33.    {1.0, 1.0, 0.6, 0.3, 0.0},    //SUNTOP
+34.    {0.1, 0.1, 0.06, 0.03, 0.4},  //SUNSET
+35.    {0.01, 0.0, 0.0, 0.0, 0.0}    //MOON
+36. };
+
+# Na koniec
+Pamiętaj, że lampy zaprojektowanej wg. mojego wzoru oraz oprogramowania używasz na własne ryzyko. Zarówno projekt jak i oprogramowanie udostępniam za darmo i nie ponoszę odpowiedzialności za ich użytkowanie oraz wynikłe z tego straty. Zapoznaj się z [warunkami licencji](https://github.com/pkied/opaal/blob/main/LICENSE). Zapraszam na [Oświetlenie Power LED Aquarium](https://www.facebook.com/groups/779087948877918), gdzie w miarę możliwości pomogę.
