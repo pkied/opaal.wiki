@@ -77,7 +77,7 @@ W tym trybie ustawisz % mocy z jaką będzie działać lampa. 100% to pełna moc
 ![Global power](http://opaal.raon.pl/md08.jpg)
 
 ## Temperatura barwowa
-W tym trybie ustawisz płynnie temperaturę barwową światła - od ciepłej (W, _ang. warm_), przez neutralną do zimnej (C, _ang. cold).
+W tym trybie ustawisz płynnie temperaturę barwową światła - od ciepłej (W, _ang. warm_), przez neutralną do zimnej (C, _ang. cold_).
 
 ![Light temperature](http://opaal.raon.pl/md09.jpg)
 
