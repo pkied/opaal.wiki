@@ -14,7 +14,7 @@ Od lewej widoczne:
 * gniazdo USB 2.0 połączone bezpośrednio z Arduino (umożliwia bezpośrednie programowanie lampy);
 * przycisk wyboru trybu konfiguracji (_ang. mode_), dalej oznaczony jako **MODE**;
 * przycisk wyboru wartości (_ang. select_), dalej oznaczony jako **SELECT**;
-* gniazdo DC 9V.
+* gniazdo DC 12V.
 
 ![Lamp ports and buttons](http://opaal.raon.pl/opaal_ports.jpg)
 
