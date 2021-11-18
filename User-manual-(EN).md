@@ -12,8 +12,8 @@ Lamp feet are located on both sides of the housing. One of the feet has 2 socket
 
 From the left visible:
 * USB 2.0 socket connected directly to the Arduino (allows direct programming of the lamp);
-* configuration ** MODE ** button;
-* value ** SELECT ** button;
+* configuration **MODE** button;
+* value **SELECT** button;
 * DC 12V socket.
 
 ![Lamp ports and buttons](http://opaal.raon.pl/opaal_ports.jpg)
@@ -29,7 +29,7 @@ The status bar shows the current lighting status information (from left to right
 * temperature inside the lamp housing in degrees Celsius;
 * active cooling status (~ when enabled).
 
-The screen will automatically turn off after 1 minute (sleep mode). Select ** MODE ** to turn on the screen.
+The screen will automatically turn off after 1 minute (sleep mode). Select **MODE** to turn on the screen.
 
 # Simulation of lighting in the cycle of the time of day
 The lamp simulates the times of the day: sunrise, day, sunset, and night: moonlight and night. Sunrise and sunset take half an hour.
@@ -39,7 +39,7 @@ If you set the daytime cycle start to 10:00 and the day duration to 10 hours (se
 The transition from one time point to the next occurs smoothly within the time set during configuration.
 
 # Configuration of the lamp
-Configuration is done by changing the configuration mode with the ** MODE ** button and selecting the appropriate value with the ** SELECT ** button. On the screen you will see the property you are configuring and the selected value. Each time you press ** MODE **, the screen will show the next configuration property and its current value.
+Configuration is done by changing the configuration mode with the **MODE** button and selecting the appropriate value with the **SELECT** button. On the screen you will see the property you are configuring and the selected value. Each time you press **MODE**, the screen will show the next configuration property and its current value.
 
 ## Current time (hour)
 In this mode, you set the current time.
@@ -91,13 +91,13 @@ in this mode you will save the settings, including the current time. If you don'
 
 ![Save settings](http://opaal.raon.pl/md11.jpg)
 
-To save the settings, press ** SELECT **. On the work screen, you will see NO change to YES, then the screen goes blank and goes into sleep mode.
+To save the settings, press **SELECT**. On the work screen, you will see NO change to YES, then the screen goes blank and goes into sleep mode.
 
 # Customization of the controller software
 The downloaded [software] (https://github.com/pkied/opaal) can be adapted to the lamp you have built.
 
 ## Control pin and active cooling temperature
-Depending on the needs and connection of the controller, you can change the control pin and the temperature of turning on and off the fans. The line in the ** opaal.ino ** file is responsible for this:
+Depending on the needs and connection of the controller, you can change the control pin and the temperature of turning on and off the fans. The line in the **opaal.ino** file is responsible for this:
 
 ***
 
@@ -111,7 +111,7 @@ Arguments:
 3. controller pin number (it must be a PWM pin).
 
 ## Color channel control pins (drivers)
-Each LED color should have independent control. Depending on the pins to which the drivers are connected, you can indicate these pins for the next color channels. In this case, they will be: white (w), red (r), green (g), blue (b), and yellow (y). The lines in the ** opaal_lamp.h ** file are responsible for this:
+Each LED color should have independent control. Depending on the pins to which the drivers are connected, you can indicate these pins for the next color channels. In this case, they will be: white (w), red (r), green (g), blue (b), and yellow (y). The lines in the **opaal_lamp.h** file are responsible for this:
 
 ***
 
@@ -124,7 +124,7 @@ Each LED color should have independent control. Depending on the pins to which t
 ***
 
 ## The color of the light (power of the channels) for the time of day
-You can adjust the color of the light for each time of the day: night (night), dawn (sunrise), day (suntop), evening (sunset), moonlight (moon). Successive values ​​in a given line correspond to the following colors: white (w), red (r), green (g), blue (b) and yellow (y). The value of the power of a given channel is defined by a real number in the range from 0.0 to 1.0. 0.0 means complete shutdown of the given channel, while 1.0 - maximum power. Remember that the final light output will be further limited by setting the global light output. The set light color is additionally controlled by the lamp settings. Therefore, the values ​​entered here will only be true for a neutral hue setting. Setting a warmer or cooler color will modify the original settings by adding and subtracting the appropriate amount of light towards red or blue. The lines of code in the ** opaal_lamp.h ** file are responsible for setting the power for individual times of the day:
+You can adjust the color of the light for each time of the day: night (night), dawn (sunrise), day (suntop), evening (sunset), moonlight (moon). Successive values ​​in a given line correspond to the following colors: white (w), red (r), green (g), blue (b) and yellow (y). The value of the power of a given channel is defined by a real number in the range from 0.0 to 1.0. 0.0 means complete shutdown of the given channel, while 1.0 - maximum power. Remember that the final light output will be further limited by setting the global light output. The set light color is additionally controlled by the lamp settings. Therefore, the values ​​entered here will only be true for a neutral hue setting. Setting a warmer or cooler color will modify the original settings by adding and subtracting the appropriate amount of light towards red or blue. The lines of code in the **opaal_lamp.h** file are responsible for setting the power for individual times of the day:
 
 ***
 
@@ -145,4 +145,4 @@ You can adjust the color of the light for each time of the day: night (night), d
 ***
 
 # At the end
-Remember that the lamp designed according to Use my design and software at your own risk. I provide both the design and the software for free and I am not responsible for their use and the resulting losses. Read the [license terms] (https://github.com/pkied/opaal/blob/main/LICENSE). Please visit [Power LED Aquarium Lighting] (https://www.facebook.com/groups/779087948877918), where I will help if possible.
+Remember that the lamp designed according to Use my design and software at your own risk. I provide both the design and the software for free and I am not responsible for their use and the resulting losses. Read the [license terms](https://github.com/pkied/opaal/blob/main/LICENSE). Please visit [Power LED Aquarium Lighting](https://www.facebook.com/groups/779087948877918), where I will help if possible.
