@@ -94,7 +94,7 @@ in this mode you will save the settings, including the current time. If you don'
 To save the settings, press **SELECT**. On the work screen, you will see NO change to YES, then the screen goes blank and goes into sleep mode.
 
 # Customization of the controller software
-The downloaded [software] (https://github.com/pkied/opaal) can be adapted to the lamp you have built.
+The downloaded [software](https://github.com/pkied/opaal) can be adapted to the lamp you have built.
 
 ## Control pin and active cooling temperature
 Depending on the needs and connection of the controller, you can change the control pin and the temperature of turning on and off the fans. The line in the **opaal.ino** file is responsible for this:
