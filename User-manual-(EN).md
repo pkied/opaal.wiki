@@ -19,7 +19,7 @@ From the left visible:
 ![Lamp ports and buttons](http://opaal.raon.pl/opaal_ports.jpg)
 
 # Screen
-The screen is divided into 2 parts: the status bar at the top, and the work area below. As soon as the power is turned on, you can see both the status bar and the work area showing the current time (hour and minute).
+The screen is divided into 2 sections: the status bar at the top, and the work area below. As soon as the power is turned on, you can see both the status bar and the work area showing the current time (hour and minute).
 
 ![OLED clock](http://opaal.raon.pl/md01.jpg)
 
