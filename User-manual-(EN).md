@@ -1,5 +1,5 @@
 # General information
-The lamp is used to illuminate a plant freshwater aquarium. The lamp light is suitable for growing aquarium plants and reproduces well the colors of the fish. The lamp simulates the solar lighting cycle during the day: dawn, day, dusk, moon and night. The configuration of the lamp is done using buttons and an oled screen, which are placed on the housing.
+The lamp is used to illuminate a plant freshwater aquarium. The lamp light is suitable for planted aquarium. The lamp simulates the solar lighting cycle during the day: dawn, day, dusk, moon and night. The configuration of the lamp is done using buttons and an oled screen, which are placed on the housing.
 
 ![Lamp bottom](http://opaal.raon.pl/opaal_bottom.jpg)
 
