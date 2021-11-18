@@ -5,7 +5,7 @@ The lamp is used to illuminate a plant freshwater aquarium. The lamp light is su
 
 # Case
 The aluminum housing allows heat dissipation. Additional fans keep the case cool. The fans turn on automatically. The housing has an OLED screen, which is used to display the current status of the lamp and its configuration.
-![Lamp top] (http://opaal.raon.pl/opaal_top.jpg)
+![Lamp top](http://opaal.raon.pl/opaal_top.jpg)
 
 Lamp feet are located on both sides of the housing. One of the feet has 2 sockets and 2 control buttons.
 ![Lamp side](http://opaal.raon.pl/opaal_side.jpg)
