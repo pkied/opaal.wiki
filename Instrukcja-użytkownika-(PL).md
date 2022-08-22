@@ -49,47 +49,47 @@ W tym trybie ustawiasz aktualną godzinę.
 ## Bieżący czas (minuta)
 W tym trybie ustawiasz aktualną minutę.
 
-![Time setting (minute)](http://opaal.raon.pl/md03a.jpg)
+![Time setting (minute)](http://opaal.raon.pl/md02b.jpg)
 
 ## Czas rozpoczęcia cyklu dziennego (godzina)
 W tym trybie ustawisz godzinę, od której lampa symuluje początek dnia.
 
-![Start time (hour)](http://opaal.raon.pl/md04.jpg)
+![Start time (hour)](http://opaal.raon.pl/md03a.jpg)
 
 ## Czas rozpoczęcia cyklu dziennego (minuta)
 W tym trybie ustawisz minutę, od której lampa symuluje początek dnia.
 
-![Start time (minute)](http://opaal.raon.pl/md05.jpg)
+![Start time (minute)](http://opaal.raon.pl/md3b.jpg)
 
 ## Czas trwania dnia
 W tym trybie ustawisz liczbę godzin symulacji dnia.
 
-![Day duration](http://opaal.raon.pl/md06.jpg)
+![Day duration](http://opaal.raon.pl/md04.jpg)
 
 ## Czas trwania oświetlenia księżycowego
 W tym trybie ustawisz liczbę godzin symulacji światła księżycowego.
 
-![Moon duration](http://opaal.raon.pl/md07.jpg)
+![Moon duration](http://opaal.raon.pl/md05.jpg)
 
 ## Globalna moc oświetlenia
 W tym trybie ustawisz % mocy z jaką będzie działać lampa. 100% to pełna moc.
 
-![Global power](http://opaal.raon.pl/md08.jpg)
+![Global power](http://opaal.raon.pl/md06.jpg)
 
 ## Temperatura barwowa
 W tym trybie ustawisz płynnie temperaturę barwową światła - od ciepłej (W, _ang. warm_), przez neutralną do zimnej (C, _ang. cold_).
 
-![Light temperature](http://opaal.raon.pl/md09.jpg)
+![Light temperature](http://opaal.raon.pl/md07.jpg)
 
 ## Czas trwania zmiany barwy
 w tym trybie ustawisz czas trwania przejścia z jednej barwy światłą w kolejną, w trakcie symulacji pór dnia.
 
-![Light color transition time](http://opaal.raon.pl/md10.jpg)
+![Light color transition time](http://opaal.raon.pl/md08.jpg)
 
 ## Zapis ustawień
 w tym trybie zapiszesz ustawienia, łącznie z bieżącym czasem. Jeśli tego nie zrobisz, po zaniku zasilania, Twoje ustawienia nie będą widoczne. Dzięki temu, możesz również eksperymentować z ustawieniami - jeśli nie będą Ci odpowiadać - wyłącz zasilanie i włącz ponownie. Lampa włączy sięz ostatnio zapisanymi ustawieniami konfiguracji. 
 
-![Save settings](http://opaal.raon.pl/md11.jpg)
+![Save settings](http://opaal.raon.pl/md09.jpg)
 
 Aby wykonać zapis ustawień, wciśnij **SELECT**. Na ekranie roboczym zobaczysz zmianę NO na YES, po czym ekran zgaśnie przejdzie w tryb uśpienia.
 
