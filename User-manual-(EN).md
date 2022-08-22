@@ -49,47 +49,47 @@ In this mode, you set the current time.
 ## Current time (minute)
 In this mode you set the current minute.
 
-![Time setting (minute)](http://opaal.raon.pl/md03a.jpg)
+![Time setting (minute)](http://opaal.raon.pl/md02b.jpg)
 
 ## Day cycle start time (hour)
 In this mode, you set the time from which the lamp simulates the beginning of the day.
 
-![Start time (hour)](http://opaal.raon.pl/md04.jpg)
+![Start time (hour)](http://opaal.raon.pl/md03a.jpg)
 
 ## Day cycle start time (minute)
 In this mode, you set the minute from which the lamp simulates the beginning of the day.
 
-![Start time (minute)](http://opaal.raon.pl/md05.jpg)
+![Start time (minute)](http://opaal.raon.pl/md03b.jpg)
 
 ## The duration of the day
 In this mode, you will set the number of hours of simulation of the day.
 
-![Day duration](http://opaal.raon.pl/md06.jpg)
+![Day duration](http://opaal.raon.pl/md04.jpg)
 
 ## The duration of the moon lighting
 In this mode, you set the number of hours of moonlight simulation.
 
-![Moon duration](http://opaal.raon.pl/md07.jpg)
+![Moon duration](http://opaal.raon.pl/md05.jpg)
 
 ## Global lighting power
 In this mode, you will set the% of power with which the lamp will work. 100% is full power.
 
-![Global power](http://opaal.raon.pl/md08.jpg)
+![Global power](http://opaal.raon.pl/md06.jpg)
 
 ## Color temperature
 In this mode, you can smoothly set the color temperature of light - from warm (W), through neutral to cold (C).
 
-![Light temperature](http://opaal.raon.pl/md09.jpg)
+![Light temperature](http://opaal.raon.pl/md07.jpg)
 
 ## Duration of color change
 in this mode, you set the duration of the transition from one light color to the next, during the simulation of the times of the day.
 
-![Light color transition time](http://opaal.raon.pl/md10.jpg)
+![Light color transition time](http://opaal.raon.pl/md08.jpg)
 
 ## Save settings
 in this mode you will save the settings, including the current time. If you don't, after a power outage, your settings will not be visible. Thanks to this, you can also experiment with the settings - if they do not suit you - turn the power off and on again. The lamp will turn on with the last saved configuration settings.
 
-![Save settings](http://opaal.raon.pl/md11.jpg)
+![Save settings](http://opaal.raon.pl/md09.jpg)
 
 To save the settings, press **SELECT**. On the work screen, you will see NO change to YES, then the screen goes blank and goes into sleep mode.
 
