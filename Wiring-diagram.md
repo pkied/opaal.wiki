@@ -1,1 +1,1 @@
-![Wiring diagram](http://opaal.raon.pl/opaal_circuit_01.png)
+![Wiring diagram](http://opaal.raon.pl/opaal_circuit.png)
